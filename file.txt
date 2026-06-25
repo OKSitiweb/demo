@@ -1,0 +1,11 @@
+public_html/ (o htdocs/)
+├── .htaccess          <-- FONDAMENTALE
+├── index.html
+├── manifest.json
+├── sw.js
+├── assets/
+│   ├── index-xxxxx.js
+│   └── index-xxxxx.css
+└── icons/
+    ├── icon-72x72.png
+    └── ...
